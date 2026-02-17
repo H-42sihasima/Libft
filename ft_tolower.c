@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sihasima <sihasima@student.42.fr>          +#+  +:+       +#+        */
+/*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/01/20 12:40:28 by sihasima          #+#    #+#             */
-/*   Updated: 2026/01/22 15:13:26 by sihasima         ###   ########.fr       */
+/*   Created: 2026/02/17 14:17:57 by sihasima          #+#    #+#             */
+/*   Updated: 2026/02/17 14:18:07 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
