@@ -1,13 +1,38 @@
 
 *This project has been created as part of the 42 curriculum by sihasima.*
 
-# Libft
+# Description
 
-## Description
+Libft is the first fundamental project of the core curriculum at Ecole 42. It consists of recreating fundamental functions of the standard C library (libc), and other utility functions, to create its own static library(.a). It aims to master memory management, string manipulation, and string lists in accordance with the standard.
 
-Libft is the first fundamental project of the core curriculum at Ecole 42. It consists of recreating a library of standard C functions in C. It aims to master memory management, string manipulation, and string lists in accordance with the standard.
+# Instructions
 
-#Function Overview
+## Compilation
+The project includes a **Makefile** to automate the build process.
+To build the library, run:
+``bash
+make
+
+Available make command:
+* `make` : Compiles the library `libft.a`.
+* `make clean` : Removes object files (`.o`).
+* `make fclean` : Removes object files and the library.
+* `make re` : Forces a full re-compilation.
+
+## Usage
+In this project, include the header and link the `.a` file:
+1. Include : `#include "libft.h"`
+2. With the flags: `-Wall -Werror -Wextra`, compile the projet with the library: `cc -Wall -Werror -Wextra file.c -L. -lft` (`-lft` links `libft.a` and `-L.` specifies the current directory).
+
+# Resources
+
+**Man pages:** Used to understand the strict behavior and edge cases of libc functions.
+**42 Norm:** All code follows the standard 42.
+
+**use of AI**:
+The AI helped me to understand the project's logic and sometimes the expected output of the code.
+
+# Details description of the library:
 
 The lists of functions are organized according to their categories.
 
@@ -40,7 +65,7 @@ The lists of functions are organized according to their categories.
  `ft_strdup` : Creates a duplicate of a string.
 
 
-### 2. Additional Functions
+## 2. Additional Functions
 *this is a useful tools not included in the standard libc.*
 There tools are
 | Function | Description |
@@ -57,7 +82,7 @@ There tools are
  `ft_putendl_fd` : Outputs a string followed by a newline to a file descriptor. |
  `ft_putnbr_fd` : Outputs an integer to a file descriptor. |
 
-###### 3. Linked List Functions (Mandatory)
+## 3. Linked List Functions (Mandatory)
 *Functions to manipulate dynamic data structures and avoid complex manual pointer manipulation.*
 
 | Function | Description |
@@ -72,25 +97,3 @@ There tools are
  `ft_lstiter` : Iterates through the list and applies a function to its content.
  `ft_lstmap` : Iterates and applies a function to create a new list.
 
-## Instructions
-
-### Compilation
-The project includes a **Makefile** to automate the build process.
-
-* `make` : Compiles the library `libft.a`.
-* `make clean` : Removes object files (`.o`).
-* `make fclean` : Removes object files and the library.
-* `make re` : Forces a full re-compilation.
-
-### Usage
-In this project, include the header and link the `.a` file:
-1. `#include "libft.h"`
-
-## Resources
-
-#### References
-* **Man pages:** Used to understand the strict behavior and edge cases of libc functions.
-* **42 Norm:** All code follows the standard 42.
-
-## use of AI:
-AI (chatGPT): The AI that i chosen and helped me the logic of the libc project.

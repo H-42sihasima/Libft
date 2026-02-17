@@ -6,7 +6,7 @@
 /*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/30 12:16:59 by sihasima          #+#    #+#             */
-/*   Updated: 2026/02/16 12:51:04 by sihasima         ###   ########.fr       */
+/*   Updated: 2026/02/17 13:35:09 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ void	ft_putnbr_fd(int n, int fd)
 	char	c;
 
 	nb = n;
+	if (fd < 0)
+		return ;
 	if (nb == -2147483648)
 	{
 		write(fd, "-2147483648", 11);

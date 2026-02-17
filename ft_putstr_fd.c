@@ -6,7 +6,7 @@
 /*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/04 16:12:26 by sihasima          #+#    #+#             */
-/*   Updated: 2026/02/16 11:46:11 by sihasima         ###   ########.fr       */
+/*   Updated: 2026/02/17 13:24:53 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void	ft_putstr_fd(char *s, int fd)
 	int	i;
 
 	i = 0;
+	if (fd < 0)
+		return ;
 	while (s[i] != '\0')
 	{
 		write(fd, &s[i], 1);

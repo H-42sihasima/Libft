@@ -6,7 +6,7 @@
 /*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/10 12:22:01 by sihasima          #+#    #+#             */
-/*   Updated: 2026/02/14 16:26:36 by sihasima         ###   ########.fr       */
+/*   Updated: 2026/02/17 13:26:29 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 {
 	t_list	*ptr;
 
-	if (!new)
+	if (!new || !lst)
 		return ;
 	if (!*lst)
 	{

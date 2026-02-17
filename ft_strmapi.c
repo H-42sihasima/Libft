@@ -6,7 +6,7 @@
 /*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/30 10:40:06 by sihasima          #+#    #+#             */
-/*   Updated: 2026/02/04 14:06:11 by sihasima         ###   ########.fr       */
+/*   Updated: 2026/02/17 13:23:08 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,10 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	unsigned int	i;
 	char			*tab;
 
+	if (!s)
+		return (NULL);
 	len = ft_strlen(s);
-	tab = malloc(sizeof(char) *(len + 1));
+	tab = malloc(sizeof(char) * (len + 1));
 	if (!tab)
 		return (NULL);
 	i = 0;

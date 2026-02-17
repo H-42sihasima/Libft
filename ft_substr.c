@@ -6,7 +6,7 @@
 /*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/27 09:23:00 by sihasima          #+#    #+#             */
-/*   Updated: 2026/02/16 15:52:32 by sihasima         ###   ########.fr       */
+/*   Updated: 2026/02/17 13:21:36 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	unsigned int	j;
 
 	i = 0;
+	if (!s)
+		return (NULL);
 	if (start > ft_strlen(s))
 		len = 0;
 	if (len > ft_strlen(s) - start)
