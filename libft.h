@@ -6,14 +6,13 @@
 /*   By: sihasima <sihasima@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/14 09:45:32 by sihasima          #+#    #+#             */
-/*   Updated: 2026/02/14 16:52:30 by sihasima         ###   ########.fr       */
+/*   Updated: 2026/02/26 11:18:39 by sihasima         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 # include <stdint.h>
-# include <stdio.h>
 # include <stdlib.h>
 # include <unistd.h>
 
